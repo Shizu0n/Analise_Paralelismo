@@ -1,0 +1,4 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.referencedLibraries": ["jocl-2.0.4/jocl-2.0.4.jar"]
+}
